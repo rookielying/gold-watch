@@ -1,20 +1,26 @@
 {
-  "generated_at": "2026-12-21T00:44:20.768934+08:00",
+  "generated_at": "2026-12-21T14:47:47.590026+08:00",
   "gold_code": "JCJ",
   "name": "浙商银行积存金",
   "latest": {
-    "price": 790.78,
-    "trade_time": "2026-12-19T02:29:59+08:00",
-    "open": 786.46,
-    "pre_close": 786.45,
-    "high": 791.47,
-    "low": 785.98,
-    "raise_amt": 4.33,
-    "raise_pct": 0.0055058
+    "price": 789.41,
+    "trade_time": "2026-12-21T14:47:46+08:00",
+    "open": 795.69,
+    "pre_close": 790.78,
+    "high": 797.23,
+    "low": 787.16,
+    "raise_amt": -1.37,
+    "raise_pct": -0.0017325
   },
   "historical_high": 1010.21,
   "historical_low": 756.03,
-  "today_series": [],
-  "today_count": 0,
-  "total_count": 357
+  "today_series": [
+    {
+      "t": "2026-12-21T14:47:46+08:00",
+      "p": 789.41,
+      "source": "jd_gold"
+    }
+  ],
+  "today_count": 1,
+  "total_count": 358
 }
